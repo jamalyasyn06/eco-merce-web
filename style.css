@@ -1,0 +1,114 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+body{
+    background: linear-gradient(#111,#222);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+body::after{
+    content: '';
+    width: 100%;
+    height: 100%;
+    background-color: red;
+    position: absolute;
+    z-index: -1;
+    clip-path: circle(40% at right 70%);
+    
+}
+.content{
+    height: 100%;
+    width: 80%;
+     background-color: rgb(137, 138, 139);
+     border-radius: 15px;
+     overflow: hidden;
+}
+nav{
+    display: flex;
+    justify-content: space-between ;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+}
+nav .logo{
+    color: #fffefe;
+    text-decoration: none;
+    font-size: 20px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+nav ul li{
+    display: inline-block;
+    margin: 0 6px;
+    font-size: 18px;
+    font-weight: 500;
+    color: rgb(0, 255, 0);
+    
+
+}
+nav ul li:hover{
+    color: #fffefe;
+    cursor: pointer;
+}
+.main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    width: 80% ;
+    margin: auto;
+}
+.main .text{
+    color: aliceblue;
+    width: 40%;
+}
+.main .text h2{
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+main{
+    color: red;
+}
+.main .text p{
+    line-height: 25px;
+    margin: 10px ;
+    
+   letter-spacing: 1px;
+}
+.main .image{
+    width: 100%;
+}
+.main .image  img{
+width: 400px;
+}
+@media (min-width:750px) and (max-width:1000px){
+   .main img{
+    width: 300px;
+   }
+    
+}
+@media (max-width:750px) {
+
+.main{
+    flex-direction: column;
+    justify-content: center;
+  
+}
+.main .image, .main .text{
+    width: 80%;
+}
+nav{
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 15px;
+}
+
+}
